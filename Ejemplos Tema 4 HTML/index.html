@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplos de HTML</title>
+    <style>
+        th{
+            background-color: rgba(90, 14, 90, 0.459);
+            
+        }
+        .red{
+            background-color: rgba(113, 80, 173, 0.342);
+        }
+        body {
+            font-family: cursive;
+            margin: 20px;
+            line-height: 1.5;
+            color: rgba(29, 23, 46, 0.651);
+        }
+        article {
+            background-color: rgba(190, 150, 212, 0.329);
+            border: 1px solid springgreen;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 id="inicio">Tema 4 HTML</h1>
+    </nav>
+        <ul>
+            <li><a href="#">Tema 1: Listas</a></li>
+            <li><a href="#Tablas">Tema 2: Tablas</a></li>
+            <li><a href="#Hipervinculo">Tema 3 :Hipervinculos</a></li>
+            <li><a href="#Videos">Tema 4 :Videos</a></li>
+            <li><a href="formulario.html">Tema 5:Formularios </a></li>
+       </ul>
+       </nav>     
+    </header>
+    <main>
+        <article>
+            <h2>Listas</h2>
+            <section>
+                <h3>Listas Ordenadas</h3>
+                <h4>Animales</h4>
+                <ol>
+                    <li>Michis😼</li>
+                    <li>Perritos🐶</li>
+                    <li>Conejos🐰</li>
+                    <li>Tortugas🐢</li>
+                </ol>
+                <h4>Paises</h4>
+                <ol>
+                <li>Mexico</li>
+                <li>Japon</li>
+                <li>Francia</li>
+                <li>Alemania</li>
+                </ol>
+            </section>
+            <section>
+                <h3>Listas no ordenadas</h3>
+                <h4>Frutas</h4>
+                <ul>
+                    <li>Manzana🍅</li>
+                    <li>Kiwi🥝</li>
+                    <li>Platano🍌</li>
+                    <li>Sandia🍉</li>
+                </ul>
+                <h4>Colores</h4>
+                <ul>                
+                <li>Azul💙</li>
+                <li>Rojo💓</li>
+                <li>Verde💚</li>
+                <li>Negro🖤</li>
+                </ul>            
+                </section>
+                <section>
+                    <h3>Listas de definicion o descripcion</h3>
+                    <dl>
+                        <dt>Aries</dt>
+                        <dd>Uno de los doce signos del horoscopo.</dd>
+                        <dt>Dona</dt>
+                        <dd>Uno de mis bocadillos favoritos.</dd>
+                        <dt>Oracle</dt>
+                        <dd>Es una corporacionmultinacional de tecnologia.</dd>
+                    </dl>
+                </section>
+                <article id="Tablas">
+                    <h2>Tablas</h2>
+                    <section>
+                        <table border="1px" style="width: 70%;background-color: rgba(176, 132, 218, 0.384);">
+                            <caption>Registros de puntaje</caption>                                                                        
+                            <tr><th>Nombre</th><th>Apellido</th><th>Puntaje</th></tr>
+                            <tr><td>Tania</td><td>Mejia</td><td class="red">900</td></tr>
+                            <tr><td>Angelica</td><td>Gomez</td><td class="red">70</td></tr>
+                            <tr><td>Mamiwuo</td><td>Nevarez</td><td class="red">2000</td></tr>
+                            <tr><td>Paulina</td><td>Delgado</td><td class="red">59</td></tr>
+                        </table>
+ <hr>
+ <br>                   
+
+    <h2>Tablas con propiedades</h2>
+    <h3>Tablas usando colspan</h3>
+<table border="1px" style="width: 50%;border: 1px solid; margin:auto">
+    <tr>
+        <th>Nombre</th><th colspan="2">No. Movil</th>
+    </tr>
+    <tr>
+        <td>Omar Mejia</td>
+        <td>5518784382</td>
+        <td>5512673976</td>
+    </tr>   
+</table>
+<h3>Tabla con rowspan</h3>
+<table border="1px" style="width: 50%;margin:auto">
+    <caption>Ejemplo de rowspan</caption>
+    <tr><th>Nombre</th><td>Omar Mejia</td></tr>
+    <tr><th rowspan="2">No. Movil</th><td>5518784382</td></tr>
+    <tr><td>5512673976</td></tr>
+</table>    
+                       </section>
+                 </article>
+                 <article id="Hipervinculo">
+
+                 <h2>Hipervinculo</h2>
+                 <h3>Ejemplos de enlaces,etiqueta a (anchor)</h3>
+                 <ol>
+                    <li><a href="https://www.steren.com.mx/">Click para visitar Steren</a></li>
+                    <li><a href="https://www.shein.com.co/women?msockid=22e812f03bdd613835c6045c3a7a6055">Click para visitar Shein</a></li>
+                    <li><a href="https://www.amazon.com.mx/ref=nav_logo">Amazon</a></li>
+                 </ol>           
+        </article>
+        <h3>Hiper vinculos a otra seccion de una pagina</h3>
+        <h2>Ejemplo de enlace a otra secciom</h2>
+        <p>El siguiente enlace nos translada al inicio de la pagina</p>
+        <a href="#inicio">Click para ir al inicio</a>
+        <section>
+            <h3>Hipervinculo en imagenes</h3>
+            <a href="https://www.arquitecturaydiseno.es/" target="_blank"><img src="https://tse3.mm.bing.net/th/id/OIP.hi7F4dYm5SslSKc7ynJrdgHaLH?rs=1&pid=ImgDetMain&o=7&rm=3" width="15%"></a>           
+        </section>
+        <section>
+            <h3>Hipervinculo a correos</h3>
+            <a href="mailto:tm983233@gmail.com" subject="Correo">Enviame un correo</a>            
+        </section>
+        <section>
+            <h3>Hipervinculo a numero telefonico</h3>
+            <a href="tel:+5645261071">Llamar a este numero</a>
+        </section>
+        <section>
+            <h3>Hipervinculo para descargar contenido</h3>
+            <a href="Documetos/42.-El-Principito-Antoine-de-Saint-Exupery.pdf" download>Click aqui para descargar</a>
+            <a href="Documetos/42.-El-Principito-Antoine-de-Saint-Exupery.pdf" >  Click aqui para ver</a>
+        </section>
+        <article id="Videos">
+            <h2>Videos en pagina</h2>
+            <section>
+                <video src="multimedia/313746_small.mp4" autoplay loop  width="20%"></video>
+            </section>
+            <hr>
+            <section>
+                <video src="multimedia/313750_small.mp4" autoplay loop  width="20%"></video>
+            </section>
+        </article>
+        <article>
+            <h2>Audio en la pagina</h2>
+            <audio src="Audio/rhythm-de-la-isla-355674.mp3" controls ></audio>
+        </article>
+        <article>
+            <h2>Etiqueta iframe</h2>
+            <h3>Ejemplo de insertare video de youtube</h3>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/D1deHBqlNdo?si=jtW17Uz_ld2-UopB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <section>
+                <h3>Ejemplo insertar una ubicacion en google maps</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3764.196065984462!2d-99.05147852406591!3d19.36066128190341!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f85f86634227%3A0x4932d207eb1d3a76!2sHospital%20Veterinario%20de%20la%20CDMX!5e0!3m2!1ses-419!2smx!4v1769627581459!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <br>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120489.27332797108!2d-99.42104080273437!3d19.3132274!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cdff0c78c4538b%3A0x6a71cf26e05bfa25!2sMichelandia!5e0!3m2!1ses-419!2smx!4v1769627928946!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <section>
+                    <h3>Ejemplo de un ifreme en tik tok</h3>
+                    <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@naaatalie81/video/7600269626785860885" data-video-id="7600269626785860885" style="max-width: 605px;min-width: 325px;" > <section> <a target="_blank" title="@naaatalie81" href="https://www.tiktok.com/@naaatalie81?refer=embed">@naaatalie81</a> <a title="fyp" target="_blank" href="https://www.tiktok.com/tag/fyp?refer=embed">#fyp</a> <a title="dog" target="_blank" href="https://www.tiktok.com/tag/dog?refer=embed">#dog</a> <a target="_blank" title="♬ sonido original - Ashebou" href="https://www.tiktok.com/music/sonido-original-7461024764738341637?refer=embed">♬ sonido original - Ashebou</a> </section> </blockquote> <script async src="https://www.tiktok.com/embed.js"></script>
+                </section>
+                
+            </section>
+        </article>
+        
+    </main>
+    
+    
+</body>
+</html>

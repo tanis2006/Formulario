@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta autor="Tania yael mejia delgado">
+   <title>Formularios</title>
+</head>
+<body>
+    <header>
+        <h1>Formularios de registro completo</h1>
+    </header>
+
+    <main>
+        <h2>Ejempo de formularios en HTML</h2>
+        <form action="">
+            <fieldset>
+                <legend>Informacion personal</legend>
+
+                <label for="Nombre">Nombre completo</label>
+                <input type="text" name="Nombre" id="nombre" placeholder="Tu nombre" required>
+            
+            <label for="Correo">Correo electronico</label>
+            <input type="email" name="Correo" id="Correo" placeholder="ejemplo@dominio.com" required>
+            <br>
+
+            <label for="passworld">Contraseña</label>
+            <input type="passworld" name="passworld" id="passworld" placeholder="Ingrese su contraseña"required>
+            
+            <label for="edad">Edad</label>
+            <input type="number" name="edad" id="edad" min="0" max="99" value="20" required>
+
+            <label for="tel"name="phone">Telefono (ej. 5645261071)</label>
+            <input type="tel" name="phone" id="phone" placeholder="xxx-xxx-xxx" pattern="[0-9]{3}-[0-9]-{4}"title="Formato 123-456-7890">
+            
+            <label for="url">Sitio web personal</label>
+            <input type="url" name="url" id="url" placeholder="https://miweb.com">
+           </fieldset>
+
+           <fieldset>
+            <legend>Detalles adicionales</legend>
+            <div class="group-radio">
+                <label for="genero">Genero:</label> <br>
+                <input type="radio" name="genero" id="masculino" value="M">
+                <label for="masculino">Masculino</label>
+
+                <input type="radio" name="genero" id="femenino" value="F">
+                <label for="femenino">Femenino</label>
+
+                <input type="radio" name="genero" id="otro" value="O">
+                <label for="otro">Otro</label>
+            </div>
+            <div class="checkbox-group">
+                <label for="Intereses">Intereses:</label> <br>
+
+                <input type="checkbox"name="intereses[]" id="tecnologia">
+                <label for="tecnologia">Tecnologia</label>
+
+                <input type="checkbox" name="Intereses[]" id="Deportes">
+                <label for="deportes">Deportes</label>
+
+                <input type="checkbox" name="Intereses[]" id="Arte">
+                <label for="arte">Arte</label>
+
+                <input type="checkbox" name="Intereses[]" id="Lectura">
+                <label for="lectura">Lectura</label>
+            </div>
+            <div>
+                <label for="pais">Pais de recidencia:</label>
+                <select name="pais" id="pais">
+                    <option value="">--Selecciona tu pais de origen--</option>
+                    <option value="mx">Mexico</option>
+                    <option value="es">España</option>
+                    <option value="ar">Argentina</option>
+                    <option value="co">Colombia</option>
+                    <option value="cl">Chile</option>
+                </select>
+
+                <label for="preferenciaFruta">Fruta favorita(Seleccion Multiple):</label>
+                <select id="preferenciaFruta" name="frutasFavoritas[]"multile size="4">
+                    <optgroup label="Frutas Comunes">
+                        <option value="">manzana</option>
+                        <option value="platano">platano</option>
+                        <option value="uva">uva</option>   
+                    </optgroup>
+                    <optgroup label="Frutas Exoticas">
+                        <option value="mango">mango</option>
+                        <option value="kiwi">kiwi</option>
+                        <option value="aguacate">Aguacate (Si, es una fruta.)</option>
+
+                    </optgroup>
+                </select>
+
+                <label for="comentarios">Comentarios adicionales:</label>
+                <textarea id="comentarios" name="comentarios" rows="5" placeholder="Escribe tus comentarios aqui...."></textarea>           
+            </div>
+           </fieldset>
+
+           <div class="button-group">
+            <input type="submit" value="Registrrme">
+            <input type="reset" value="Limpiar campos">
+           </div>
+
+        </form>
+    </main>
+    
+</body>
+</html>
